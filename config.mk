@@ -22,10 +22,10 @@ endif
 BOOTLEGGERS_IS_LARGE_DEVICE ?= true
 ifeq ($(BOOTLEGGERS_IS_LARGE_DEVICE),true)
     PRODUCT_PACKAGE_OVERLAYS += \
-        vendor/shishufied/overlays/wallpaper/largelads
+        vendor/shishufied/overlays/wallpaper/large
 else
     PRODUCT_PACKAGE_OVERLAYS += \
-        vendor/shishufied/overlays/wallpaper/common
+        vendor/shishufied/overlays/wallpaper/main
 endif
 
 
