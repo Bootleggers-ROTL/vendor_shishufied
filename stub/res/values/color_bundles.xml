@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Values for the default accent color -->
+    <array name="color_bundles">
+        <item>default</item>
+        <item>heirloom</item>
+        <item>christmastest</item>
+        <item>dematerialized</item>
+        <item>bubblepink</item>
+        <item>almared</item>
+        <item>holo</item>
+        <item>sakura</item>
+        <item>pacleggers</item>
+        <item>quetzalgold</item>
+        <item>dimigo</item>
+        <item>melted</item>
+        <item>lemon</item>
+        <item>mistanswer</item>
+        <item>nexodus</item>
+    </array>
+
+    <!-- Values for the default accent color -->
+    <string name="default_color_name">Classic</string>
+    <string name="bundle_name_default" translatable="false">@string/default_color_name</string>
+    <string name="color_style_default" translatable="false">EXPRESSIVE</string>
+    <color name="color_primary_default">#81A0F4</color>
+    <color name="color_secondary_default">#81A0F4</color>
+
+    <!-- Values for the heirloom pissel/material accent color -->
+    <string name="bundle_name_heirloom" translatable="false">Heirloom Bleu</string>
+    <string name="color_style_heirloom" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_heirloom" translatable="false">BOTH</string>
+    <string name="pure_color_tertiary_pure_heirloom" translatable="false">INHERIT</string>
+    <color name="color_primary_heirloom">#1a73e8</color>
+    <color name="color_secondary_heirloom">#1a73e8</color>
+    <color name="pure_color_tertiary_seed_heirloom">#009688</color>
+
+    <!-- Values for the placeholder accent color -->
+    <string name="bundle_name_christmastest" translatable="false">Jolly</string>
+    <string name="color_style_christmastest" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_christmastest" translatable="false">LIGHT</string>
+    <string name="pure_color_tertiary_pure_christmastest" translatable="false">INHERIT</string>
+    <color name="color_primary_christmastest">#165B33</color>
+    <color name="color_secondary_christmastest">#165B33</color>
+    <color name="pure_color_tertiary_seed_christmastest">#B22222</color>
+
+    <!-- Values for the dematerialized orange accent color -->
+    <string name="bundle_name_dematerialized" translatable="false">Dematerialized Orange</string>
+    <string name="color_style_dematerialized" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_dematerialized" translatable="false">DARK</string>
+    <string name="pure_color_tertiary_pure_dematerialized" translatable="false">INHERIT</string>
+    <color name="color_primary_dematerialized">#f9a372</color>
+    <color name="color_secondary_dematerialized">#f9a372</color>
+    <color name="pure_color_tertiary_seed_dematerialized">#7817C9</color>
+
+    <!-- Values for the bubblegum pink accent color -->
+    <string name="bundle_name_bubblepink" translatable="false">Bubblegum Pink</string>
+    <string name="color_style_bubblepink" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_bubblepink" translatable="false">BOTH</string>
+    <string name="pure_color_tertiary_pure_bubblepink" translatable="false">INHERIT</string>
+    <color name="color_primary_bubblepink">#e52c5f</color>
+    <color name="color_secondary_bubblepink">#e52c5f</color>
+    <color name="pure_color_tertiary_seed_bubblepink">#5b2fff</color>
+
+    <!-- Values for the almacenero accent color -->
+    <string name="bundle_name_almared" translatable="false">Almacenero</string>
+    <string name="color_style_almared" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_almared" translatable="false">LIGHT</string>
+    <string name="pure_color_tertiary_pure_almared" translatable="false">INHERIT</string>
+    <color name="color_primary_almared">#a3302d</color>
+    <color name="color_secondary_almared">#a3302d</color>
+    <color name="pure_color_tertiary_seed_almared">#d1b06d</color>
+
+    <!-- Values for the holillusion accent color, no tertiary -->
+    <string name="bundle_name_holo" translatable="false">Holillusion</string>
+    <string name="color_style_holo" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_holo" translatable="false">BOTH</string>
+    <color name="color_primary_holo">#33b5e5</color>
+    <color name="color_secondary_holo">#33b5e5</color>
+
+    <!-- Values for the sakura color -->
+    <string name="bundle_name_sakura" translatable="false">Nexodus Cold</string>
+    <string name="color_style_sakura" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_sakura" translatable="false">BOTH</string>
+    <string name="pure_color_tertiary_pure_sakura" translatable="false">INHERIT</string>
+    <color name="color_primary_sakura">#f48fb1</color>
+    <color name="color_secondary_sakura">#f48fb1</color>
+    <color name="pure_color_tertiary_seed_sakura">#d81b60</color>
+
+    <!-- Values for the pacleggers accent color -->
+    <string name="bundle_name_pacleggers" translatable="false">PACLeggers Warmth</string>
+    <string name="color_style_pacleggers" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_pacleggers" translatable="false">DARK</string>
+    <string name="pure_color_tertiary_pure_pacleggers" translatable="false">LIGHT</string>
+    <color name="color_primary_pacleggers">#f85545</color>
+    <color name="color_secondary_pacleggers">#f85545</color>
+    <color name="pure_color_tertiary_seed_pacleggers">#80106d</color>
+
+    <!-- Values for the quetzal gold accent color, no tertiary -->
+    <string name="bundle_name_quetzalgold" translatable="false">Teocuitlatl</string>
+    <string name="color_style_quetzalgold" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_quetzalgold" translatable="false">BOTH</string>
+    <color name="color_primary_squetzalgold">#DCAE4B</color>
+    <color name="color_secondary_quetzalgold">#DCAE4B</color>
+
+    <!-- Values for the DMGO Pink accent color -->
+    <string name="bundle_name_dimigo" translatable="false">DMGO PiNK</string>
+    <string name="color_style_dimigo" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_dimigo" translatable="false">BOTH</string>
+    <string name="pure_color_tertiary_pure_dimigo" translatable="false">LIGHT</string>
+    <color name="color_primary_dimigo">#fc6767</color>
+    <color name="color_secondary_dimigo">#fc6767</color>
+    <color name="pure_color_tertiary_seed_dimigo">#ec008c</color>
+
+    <!-- Values for the melted red accent color, no tertiary -->
+    <string name="bundle_name_melted" translatable="false">MELTED RED</string>
+    <string name="color_style_melted" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_melted" translatable="false">BOTH</string>
+    <color name="color_primary_melted">#ef1c54</color>
+    <color name="color_secondary_melted">#ef1c54</color>
+
+    <!-- Values for the lemon lime accent color -->
+    <string name="bundle_name_lemon" translatable="false">Lemon Limed</string>
+    <string name="color_style_lemon" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_lemon" translatable="false">BOTH</string>
+    <string name="pure_color_tertiary_pure_lemon" translatable="false">INHERIT</string>
+    <color name="color_primary_lemon">#b3f056</color>
+    <color name="color_secondary_lemon">#b3f056</color>
+    <color name="pure_color_tertiary_seed_lemon">#35e3b4</color>
+
+    <!-- Values for the unanswered mist accent color -->
+    <string name="bundle_name_mistanswer" translatable="false">Unanswered Mist</string>
+    <string name="color_style_mistanswer" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_mistanswer" translatable="false">BOTH</string>
+    <string name="pure_color_tertiary_pure_mistanswer" translatable="false">DARK</string>
+    <color name="color_primary_mistanswer">#698cbf</color>
+    <color name="color_secondary_mistanswer">#698cbf</color>
+    <color name="pure_color_tertiary_seed_mistanswer">#bbc7dc</color>
+
+    <!-- Values for the nexodus accent color -->
+    <string name="bundle_name_nexodus" translatable="false">Nexodus Cold</string>
+    <string name="color_style_nexodus" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_nexodus" translatable="false">DARK</string>
+    <string name="pure_color_tertiary_pure_nexodus" translatable="false">INHERIT</string>
+    <color name="color_primary_nexodus">#dd5676</color>
+    <color name="color_secondary_nexodus">#dd5676</color>
+    <color name="pure_color_tertiary_seed_nexodus">#2fb3d2</color>
+
+</resources>
