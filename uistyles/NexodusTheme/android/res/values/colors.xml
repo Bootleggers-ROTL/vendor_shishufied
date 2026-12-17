@@ -16,31 +16,40 @@
   -->
 
 <resources>
-    <color name="system_neutral1_0">#ffffff</color>
-    <color name="system_neutral1_10">#ffffff</color>
-    <color name="system_neutral1_50">#f0f0f0</color>
-    <color name="system_neutral1_100">#f0f0f0</color>
-    <color name="system_neutral1_200">#e2e2e2</color>
-    <color name="system_neutral1_300">#e2e2e2</color>
-    <color name="system_neutral1_400">#c6c6c6</color>
-    <color name="system_neutral1_500">#5e6884</color>
-    <color name="system_neutral1_600">#5e6884</color>
-    <color name="system_neutral1_700">#434a5e</color>
-    <color name="system_neutral1_800">#434a5e</color>
-    <color name="system_neutral1_900">#282C38</color>
-    <color name="system_neutral1_1000">#282C38</color>
+    <color name="uistyle_color_dark">#282C38</color>
 
-    <color name="system_neutral2_0">#ffffff</color>
-    <color name="system_neutral2_10">#ffffff</color>
-    <color name="system_neutral2_50">#f0f0f0</color>
-    <color name="system_neutral2_100">#f0f0f0</color>
-    <color name="system_neutral2_200">#e2e2e2</color>
-    <color name="system_neutral2_300">#e2e2e2</color>
-    <color name="system_neutral2_400">#c6c6c6</color>
-    <color name="system_neutral2_500">#5e6884</color>
-    <color name="system_neutral2_600">#5e6884</color>
-    <color name="system_neutral2_700">#434a5e</color>
-    <color name="system_neutral2_800">#434a5e</color>
-    <color name="system_neutral2_900">#282C38</color>
-    <color name="system_neutral2_1000">#282C38</color>
+    <!-- Changes for background theme, the system_neutral method 
+        doesn't work for transparency -->
+    <color name="background_device_default_light">@*android:color/uistyle_transparent_background_light</color>
+    <color name="background_device_default_dark">@*android:color/uistyle_transparent_background_dark</color>
+    <color name="primary_device_default_light">@*android:color/background_device_default_light</color>
+    <color name="primary_device_default_dark">@*android:color/background_device_default_dark</color>
+    <color name="primary_device_default_settings">@*android:color/background_device_default_light</color>
+    <!-- Colors used for backgrounds and low priority stuff -->
+    <color name="surface_dark">@*android:color/background_device_default_dark</color>
+    <color name="surface_light">@*android:color/background_device_default_light</color>
+    <color name="system_surface_dark">@*android:color/background_device_default_dark</color>
+    <color name="system_surface_light">@*android:color/background_device_default_light</color>
+    <!-- Colors used for foreground items, like settings preferences -->
+    <color name="system_surface_bright_dark">@*android:color/background_device_default_dark</color>
+    <color name="system_surface_bright_light">@*android:color/background_device_default_light</color>
+    <!-- Colors used for App titles, launcher options and floating items -->
+    <color name="system_surface_container_dark">@*android:color/background_device_default_dark</color>
+    <color name="system_surface_container_light">@*android:color/background_device_default_light</color>
+    <!-- Colors used for bottom navigation and more -->
+    <color name="system_surface_dim_dark">@*android:color/background_device_default_dark</color>
+    <color name="system_surface_dim_light">@*android:color/background_device_default_light</color>
+    <!-- Colors used for way too higher elements, like options and other preferences -->
+    <color name="system_surface_container_high_dark">@*android:color/background_device_default_dark</color>
+    <color name="system_surface_container_high_light">@*android:color/background_device_default_light</color>
+
+    <!-- Required for Launcher3 all apps scrim? -->
+    <color name="system_surface_effect_0_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_1_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_2_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_3_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_0_dark">@*android:color/uistyle_color_dark</color>
+    <color name="system_surface_effect_1_dark">@*android:color/uistyle_color_dark</color>
+    <color name="system_surface_effect_2_dark">@*android:color/uistyle_color_dark</color>
+    <color name="system_surface_effect_3_dark">@*android:color/uistyle_color_dark</color>
 </resources>

@@ -274,9 +274,6 @@ endif
 # Theme-Required overlays packages
 ifeq ($(BOOTLEGGERS_BUILD_UI_STYLE_OVERLAYS),true) 
     PRODUCT_PACKAGES += \
-        UnmonetThemeAndroidOverlay \
-        UnmonetThemeSettingsOverlay \
-        UnmonetThemeSystemUIOverlay \
         BlackThemeAndroidOverlay \
         BlackThemeSettingsOverlay \
         BlackThemeSystemUIOverlay \

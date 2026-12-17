@@ -21,4 +21,10 @@
 
     <!-- Music player divider -->
     <color name="media_divider">#00000000</color>
+
+    <!-- Taken from commit Use surface dim fallbacks in dark theme -->
+    <color name="global_actions_grid_background_blur_fallback">@android:color/system_surface_dim_light</color>
+    <color name="volume_dialog_view_background_blur_fallback">@android:color/system_surface_dim_light</color>
+    <color name="bouncer_fallback_bg">@android:color/system_surface_dim_light</color>
+    <color name="shade_panel_fallback">@*android:color/uistyle_color_light</color>
 </resources>
