@@ -29,4 +29,6 @@
     <dimen name="system_app_widget_background_radius">12dp</dimen>
     <!-- System-provided radius for inner views on app widgets. The resolved value of this resource may change at runtime. -->
     <dimen name="system_app_widget_inner_radius">8dp</dimen>
+    <!-- UI style has dark only -->
+    <integer name="uistyle_color_profile">2</integer>
 </resources>

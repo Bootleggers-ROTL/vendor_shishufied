@@ -16,31 +16,15 @@
   -->
 
 <resources>
-    <color name="system_neutral1_0">#87858e</color>
-    <color name="system_neutral1_10">#87858e</color>
-    <color name="system_neutral1_50">#b8b6c1</color>
-    <color name="system_neutral1_100">#b8b6c1</color>
-    <color name="system_neutral1_200">#97a1bf</color>
-    <color name="system_neutral1_300">#97a1bf</color>
-    <color name="system_neutral1_400">#87858e</color>
-    <color name="system_neutral1_500">#798199</color>
-    <color name="system_neutral1_600">#5b6173</color>
-    <color name="system_neutral1_700">#3d414d</color>
-    <color name="system_neutral1_800">#3d414d</color>
-    <color name="system_neutral1_900">#1f2127</color>
-    <color name="system_neutral1_1000">#1f2127</color>
+    <color name="uistyle_color_dark">#1f2127</color>
 
-    <color name="system_neutral2_0">#87858e</color>
-    <color name="system_neutral2_10">#87858e</color>
-    <color name="system_neutral2_50">#b8b6c1</color>
-    <color name="system_neutral2_100">#b8b6c1</color>
-    <color name="system_neutral2_200">#97a1bf</color>
-    <color name="system_neutral2_300">#97a1bf</color>
-    <color name="system_neutral2_400">#87858e</color>
-    <color name="system_neutral2_500">#798199</color>
-    <color name="system_neutral2_600">#5b6173</color>
-    <color name="system_neutral2_700">#3d414d</color>
-    <color name="system_neutral2_800">#3d414d</color>
-    <color name="system_neutral2_900">#1f2127</color>
-    <color name="system_neutral2_1000">#1f2127</color>
+    <!-- Required for Launcher3 all apps scrim? -->
+    <color name="system_surface_effect_0_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_1_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_2_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_3_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_0_dark">@*android:color/uistyle_color_dark</color>
+    <color name="system_surface_effect_1_dark">@*android:color/uistyle_color_dark</color>
+    <color name="system_surface_effect_2_dark">@*android:color/uistyle_color_dark</color>
+    <color name="system_surface_effect_3_dark">@*android:color/uistyle_color_dark</color>
 </resources>

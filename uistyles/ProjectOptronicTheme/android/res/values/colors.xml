@@ -18,13 +18,24 @@
 <resources>
     <!-- Changes for background theme, the system_neutral method 
         doesn't work for transparency -->
-    <color name="background_device_default_light">@*android:color/system_accent_transparent_background_light</color>
-    <color name="background_device_default_dark">@*android:color/system_accent_transparent_background_dark</color>
+    <color name="background_device_default_light">@*android:color/uistyle_transparent_background_light</color>
+    <color name="background_device_default_dark">@*android:color/uistyle_transparent_background_dark</color>
     <color name="primary_device_default_light">@*android:color/background_device_default_light</color>
     <color name="primary_device_default_dark">@*android:color/background_device_default_dark</color>
     <color name="primary_device_default_settings">@*android:color/background_device_default_light</color>
     <color name="surface_dark">@*android:color/background_device_default_dark</color>
     <color name="surface_light">@*android:color/background_device_default_light</color>
+    <color name="system_surface_dark">@*android:color/background_device_default_dark</color>
+    <color name="system_surface_light">@*android:color/background_device_default_light</color>
+    <!-- Using this to color the system settings but this might've escalated. -->
+    <color name="system_surface_bright_dark">@*android:color/background_device_default_dark</color>
+    <color name="system_surface_bright_light">@*android:color/background_device_default_light</color>
+    <color name="system_surface_container_dark">@*android:color/background_device_default_dark</color>
+    <color name="system_surface_container_light">@*android:color/background_device_default_light</color>
+    <color name="system_surface_container_high_dark">@*android:color/background_device_default_dark</color>
+    <color name="system_surface_container_high_light">@*android:color/background_device_default_light</color>
+    <color name="system_surface_dim_dark">@*android:color/background_device_default_dark</color>
+    <color name="system_surface_dim_light">@*android:color/background_device_default_light</color>
 
     <!-- This is a lazy change, dwai -->
     <color name="bootleg_accent_gradient_end_color">@*android:color/system_accent1_500</color>

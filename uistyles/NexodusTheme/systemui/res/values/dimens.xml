@@ -16,10 +16,6 @@
   -->
 
 <resources>
-    <!-- The height of the divider between the individual notifications. -->
-    <dimen name="notification_divider_height">0dp</dimen>
-    <!-- Radius for notifications corners with adjacent notifications -->
-    <dimen name="notification_corner_radius_small">0dp</dimen>
     <dimen name="overlay_action_container_corner_radius">12dp</dimen>
 
     <dimen name="qs_footer_action_corner_radius">6dp</dimen>

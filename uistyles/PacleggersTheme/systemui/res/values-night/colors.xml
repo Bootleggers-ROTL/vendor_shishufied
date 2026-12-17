@@ -18,4 +18,10 @@
 <resources>
     <!-- Notifications -->
     <color name="notification_divider_color">#00ffffff</color>
+
+    <!-- Taken from commit Use surface dim fallbacks in dark theme -->
+    <color name="global_actions_grid_background_blur_fallback">@android:color/system_surface_dim_dark</color>
+    <color name="volume_dialog_view_background_blur_fallback">@android:color/system_surface_dim_dark</color>
+    <color name="bouncer_fallback_bg">@android:color/system_surface_dim_dark</color>
+    <color name="shade_panel_fallback">@*android:color/uistyle_color_dark</color>
 </resources>

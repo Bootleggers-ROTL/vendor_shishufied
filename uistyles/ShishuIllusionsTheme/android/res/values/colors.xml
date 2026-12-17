@@ -16,6 +16,28 @@
   NOTE: You might also want to edit: core/res/res/values-night/*.xml
   -->
 <resources>
+    <color name="uistyle_color_light">#f2f2fa</color>
+    <color name="uistyle_color_dark">#030304</color>
+
+    <!-- Changes for background theme, the system_neutral method 
+        doesn't work for transparency -->
+    <color name="system_surface_bright_dark">#B0030304</color>
+    <color name="system_surface_bright_light">#B0f2f2fa</color>
+
+    <!-- Required for Launcher3 all apps scrim? -->
+    <color name="system_surface_effect_0_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_1_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_2_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_3_light">@*android:color/uistyle_color_light</color>
+    <color name="system_surface_effect_0_dark">@*android:color/uistyle_color_dark</color>
+    <color name="system_surface_effect_1_dark">@*android:color/uistyle_color_dark</color>
+    <color name="system_surface_effect_2_dark">@*android:color/uistyle_color_dark</color>
+    <color name="system_surface_effect_3_dark">@*android:color/uistyle_color_dark</color>
+
+    <!-- Notification icon/text dynamic tint -->
+    <color name="notification_text_default_color">@*android:color/system_notification_accent_color</color>
+    <color name="notification_icon_default_color">@*android:color/system_notification_accent_color</color>
+
     <!-- This is a lazy change, dwai -->
     <color name="bootleg_accent_gradient_end_color">@*android:color/system_accent1_500</color>
 </resources>
