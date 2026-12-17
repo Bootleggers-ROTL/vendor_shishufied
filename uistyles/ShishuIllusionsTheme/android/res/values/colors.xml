@@ -16,6 +16,9 @@
   NOTE: You might also want to edit: core/res/res/values-night/*.xml
   -->
 <resources>
+    <color name="uistyle_color_light">#f2f2fa</color>
+    <color name="uistyle_color_dark">#030304</color>
+
     <!-- This is a lazy change, dwai -->
     <color name="bootleg_accent_gradient_end_color">@*android:color/system_accent1_500</color>
 </resources>
