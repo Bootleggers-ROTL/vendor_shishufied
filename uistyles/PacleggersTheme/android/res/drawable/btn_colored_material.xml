@@ -25,7 +25,7 @@
                 <corners android:radius="?android:attr/buttonCornerRadius" />
                 <gradient 
                     android:startColor="@*android:color/bootleg_accent_gradient_end_color"
-                    android:endColor="@*android:color/accent_device_default"
+                    android:endColor="?android:attr/colorAccent"
                     android:angle="-45"/>
                 <padding android:left="@*android:dimen/button_padding_horizontal_material"
                          android:top="@*android:dimen/button_padding_vertical_material"

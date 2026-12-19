@@ -39,51 +39,51 @@
         android:fillAlpha="0.6"
         android:pathData="M 38.14 73.243 H 41.592 V 95.393 H 38.14 V 73.243 Z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:fillAlpha="0.6"
         android:pathData="M68.874,81.993h-9.951v-8.75h-13.39v22.155h26.962c10.584,0,19.085-8.692,19.195-22.155H77.557 C77.448,78.067,73.741,82.184,68.874,81.993z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:fillAlpha="0.8"
         android:pathData="M78.702,55.006c0,0,0.868-0.712,1.8-2.161H45.532v20.398h13.39V64.47h9.965 c4.906,0,8.679,3.644,8.679,8.559c0,0.071-0.008,0.143-0.01,0.215H91.69c0.001-0.089,0.011-0.172,0.011-0.26 C91.701,64.985,86.56,57.438,78.702,55.006z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:pathData="M82.747,44.743c0-6.741-5.159-14.981-17.558-14.981H45.532v23.084h34.969 C81.582,51.166,82.747,48.494,82.747,44.743z M65.044,52.719h-6.122V42.36h6.122c2.407,0,4.022,2.947,4.022,5.277 C69.066,49.967,67.436,52.719,65.044,52.719z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:fillAlpha="0.6"
         android:pathData="M 119.931 73.243 H 133.73 V 95.398 H 119.931 V 73.243 Z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:fillAlpha="0.8"
         android:pathData="M 119.931 52.845 H 133.73 V 73.243 H 119.931 V 52.845 Z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:pathData="M 133.73 43.248 L 153.12 43.248 L 153.12 29.761 L 100.542 29.761 L 100.542 43.248 L 119.931 43.248 L 119.931 52.845 L 133.73 52.845 Z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:fillAlpha="0.8"
         android:pathData="M 169.59 52.845 H 183.388 V 73.243 H 169.59 V 52.845 Z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:pathData="M 169.59 29.761 H 183.388 V 52.845 H 169.59 V 29.761 Z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:fillAlpha="0.6"
         android:pathData="M 169.59 95.398 L 213.19 95.398 L 213.19 81.994 L 183.388 81.994 L 183.388 73.243 L 169.59 73.243 Z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:pathData="M259.333,41.112c5.095,0,10.465,0.597,18.061,5.554l6.845-10.149c-7.962-5.591-16.399-8.318-24.905-8.333 c-15.08,0-29.249,9.2-33.478,24.661h14.976C244.546,45.962,251.848,41.112,259.333,41.112z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:fillAlpha="0.8"
         android:pathData="M 287.489 57.574 L 266.467 57.574 L 266.467 70.544 L 275.159 70.544 L 275.159 73.243 L 287.489 73.243 Z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:fillAlpha="0.8"
         android:pathData="M238.294,62.588c0-3.478,0.944-6.793,2.537-9.743h-14.976c-0.825,3.018-1.278,6.27-1.278,9.743 c0,3.826,0.55,7.384,1.543,10.655h15.226C239.442,70.073,238.294,66.431,238.294,62.588z" />
     <path
-        android:fillColor="@*android:color/accent_device_default"
+        android:fillColor="?android:attr/colorAccent"
         android:fillAlpha="0.6"
         android:pathData="M275.159,73.243v6.651c-5.005,2.746-9.078,4.167-15.826,4.167c-7.181,0-14.146-4.428-17.987-10.818H226.12 c4.527,14.909,18.431,23.747,33.213,23.747c15.078,0,22.008-5.775,28.156-10.671V73.243H275.159z" />
 </vector>
